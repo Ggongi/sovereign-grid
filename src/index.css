@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --sg-bg-base: #090d14;
+  --sg-bg-panel: #0f1623;
+  --sg-bg-elevated: #162032;
+  --sg-border-subtle: #1e2d44;
+  --sg-border-active: #38bdf8;
+  --sg-text-primary: #e2e8f0;
+  --sg-text-muted: #94a3b8;
+
+  /* Engineering overlay palette */
+  --sg-bus-a: #06b6d4;
+  --sg-bus-b: #f97316;
+  --sg-thermal-cool: #3b82f6;
+  --sg-thermal-ok: #22c55e;
+  --sg-thermal-warn: #eab308;
+  --sg-thermal-crit: #ef4444;
+  --sg-water-supply: #38bdf8;
+  --sg-water-return: #ec4899;
+  --sg-autonomy: #a855f7;
+  --sg-profit: #10b981;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--sg-bg-base);
+  color: var(--sg-text-primary);
+  font-family: 'Inter', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono,
+code,
+pre,
+.tabular-nums {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Industrial dark console scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1019;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #24344d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #385075;
+}
+
+.sg-panel {
+  background: linear-gradient(180deg, rgba(15, 22, 35, 0.94) 0%, rgba(11, 16, 26, 0.96) 100%);
+  border: 1px solid var(--sg-border-subtle);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
